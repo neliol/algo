@@ -1,0 +1,27 @@
+Début
+    Lire caractère c
+
+    longueur := 0
+    nbMots := 1
+    nbVoyelles := 0
+
+    TANT QUE c ≠ '.' FAIRE
+
+        longueur := longueur + 1
+
+        SI c = ' ' ALORS
+            nbMots := nbMots + 1
+        FIN SI
+
+        SI c ∈ {'a','e','i','o','u','y','A','E','I','O','U','Y'} ALORS
+            nbVoyelles := nbVoyelles + 1
+        FIN SI
+
+        Lire caractère c
+
+    FIN TANT QUE
+
+    Afficher longueur
+    Afficher nbMots
+    Afficher nbVoyelles
+Fin
